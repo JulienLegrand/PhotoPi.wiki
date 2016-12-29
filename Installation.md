@@ -4,7 +4,7 @@ This process is the result of many tries.
 So it may be a little chaotic :)
 
 ## Raspbian installation
-With MiniTool Partition Wizard create a new partition on SDCARD like that 👍 
+With MiniTool Partition Wizard create a new partition on SDCARD like that :
 * Name : SDCARD
 * Type : FAT32
 * Size : All the card
