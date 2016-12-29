@@ -1,7 +1,7 @@
 # Installation (from scratch)
 
 ## Raspbian installation
-With MiniTool Partition Wizard create a new partition on SDCARD like that :
+With MiniTool Partition Wizard create a new partition on SDCARD like that 👍 
 * Name : SDCARD
 * Type : FAT32
 * Size : All the card
@@ -90,8 +90,11 @@ libdvdread-dev libdvdread4
 ```
 
 ```
-sudo apt-get install libdvd-pkg
-sudo dpkg-reconfigure libdvd-pkg
+wget http://ftp.fr.debian.org/debian/pool/contrib/libd/libdvd-pkg/libdvd-pkg_1.4.0-1-2_all.deb
+sudo su
+dpkg -i libdvd-pkg_1.4.0-1-2_all.deb
+dpkg-reconfigure libdvd-pkg
+exit
 ```
 
 ```
