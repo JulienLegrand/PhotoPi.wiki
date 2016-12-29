@@ -55,14 +55,17 @@ service nmbd restart
 sudo apt-get install python-pygame omxplayer gphoto2 git ImageMagick libav-tools
 ```
 
-### installation of Mencoder (http://www.andrews-corner.org/linux/mplayer.html)
+### installation of Mencoder
+Source : http://www.andrews-corner.org/linux/mplayer.html
 ```
 sudo apt-get -y install build-essential subversion checkinstall git yasm \
 git docbook-xml docbook-xsl xsltproc libxml2-utils && \
 mkdir -pv $HOME/mplayer_build
 ```
 
-Install libfaac-dev (http://raspberrypi.stackexchange.com/questions/10250/how-do-i-install-libfaac-dev-on-raspi)
+Install libfaac-dev
+
+Source : http://raspberrypi.stackexchange.com/questions/10250/how-do-i-install-libfaac-dev-on-raspi
 
 Add this here : /etc/apt/sources.list
 ```
