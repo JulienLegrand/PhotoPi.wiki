@@ -1,5 +1,8 @@
 # Installation (from scratch)
 
+This process is the result of many tries.
+So it may be a little chaotic :)
+
 ## Raspbian installation
 With MiniTool Partition Wizard create a new partition on SDCARD like that 👍 
 * Name : SDCARD
@@ -60,6 +63,7 @@ mkdir -pv $HOME/mplayer_build
 ```
 
 Install libfaac-dev (http://raspberrypi.stackexchange.com/questions/10250/how-do-i-install-libfaac-dev-on-raspi)
+
 Add this here : /etc/apt/sources.list
 ```
 deb http://www.deb-multimedia.org/ jessie main non-free
