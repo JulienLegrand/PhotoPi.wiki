@@ -11,6 +11,9 @@ There are 3 at this times :
 - sequencePhoto
 - sequenceStopMotion
 - sequenceVideo
+It's materialized in code with 3 python files 'sequenceXXX.py'
+Sequences can be set to action 1 or 2 in the 'main.py' file
+Just call 'sequenceXXX.Start()' in the right place
 
 ## Launch
 just launch ./go.sh (with local or distant terminal)
