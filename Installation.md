@@ -25,7 +25,7 @@ apt-get upgrade
 apt-get dist-upgrade
 sudo raspi-config
 ```
-Don't change regional settings, just the keayboard layout if necessary
+Don't change regional settings, just the keyboard layout if necessary
 
 ## Samba
 For convenience but optional
