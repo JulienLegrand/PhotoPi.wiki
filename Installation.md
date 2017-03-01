@@ -186,8 +186,9 @@ apt-get autoremove
 ```
 git clone git@github.com:JulienLegrand/PhotoPi.git
 ```
+Or download it, but it can't be updated later with a simple 'git pull'
 
-Launch with : (launch remotely but local execution)
+Launch with : (locally or remotely with local execution)
 ```
 cd PhotoPi
 ./go.sh
