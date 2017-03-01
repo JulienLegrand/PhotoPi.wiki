@@ -8,3 +8,5 @@ Hardware and software requirements
 Complete installation from scratch with Raspbian
 * [[How to use|How to use]] :
 Configuration, instructions to change the behavior and commands
+* [[Credits|Credits]] :
+For code and sounds
