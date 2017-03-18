@@ -52,7 +52,7 @@ service nmbd restart
 
 ## Requirements
 ```
-sudo apt-get install python-pygame python-gpiozero omxplayer gphoto2 git ImageMagick libav-tools
+sudo apt-get install python-pygame python-pip python-gpiozero omxplayer gphoto2 git ImageMagick libav-tools
 ```
 
 ### installation of Mencoder
