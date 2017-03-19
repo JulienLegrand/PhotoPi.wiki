@@ -53,7 +53,10 @@ service nmbd restart
 ## Requirements
 ```
 sudo apt-get install python-pygame omxplayer gphoto2 git ImageMagick libav-tools
-sudo pip install PyDrive
+
+wget https://storage.googleapis.com/golang/go1.7.linux-armv6l.tar.gz
+tar -C /usr/local -xzf go1.7.linux-armv6l.tar.gz
+export PATH=$PATH:/usr/local/go/bin
 ```
 
 ### installation of Mencoder
