@@ -8,3 +8,5 @@ Made with code from : (non exhaustive)
 
 # Free sounds
 - https://www.soundjay.com
+- http://www.memoclic.com
+- http://www.universal-soundbank.com
