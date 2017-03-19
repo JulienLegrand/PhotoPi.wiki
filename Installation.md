@@ -53,7 +53,7 @@ service nmbd restart
 ## Requirements
 ```
 sudo apt-get install python-pygame omxplayer gphoto2 git ImageMagick libav-tools
-pip install PyDrive
+sudo pip install PyDrive
 ```
 
 ### installation of Mencoder
