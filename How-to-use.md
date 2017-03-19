@@ -5,7 +5,7 @@ Edit the config.py file to change settings (ie. resolution, path to media, etc.)
 The result is not guaranted for all combinations
 
 ## Change behavior
-I've done many tests to find fun behavior
+I've done many tests to find fun behaviors
 All these tests are called "sequences"
 There are 3 at this times :
 - sequencePhoto
