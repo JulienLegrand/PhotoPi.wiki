@@ -14,8 +14,6 @@ Some adaptations could be necessary.
 Same advice for software : change could be made and newer version too.
 External calls of these applications can be modified in the code.
 
-- Raspbian Jessie 8.0
-- Python 2.7.9 (Raspbian default)
+- Linux Debian Bullseye (without desktop)
+- Python 3
 - Gphoto2 2.5.10 to 2.5.11.1
-- OmxPlayer
-- ImageMagick 6.8.9-9 Q16 arm
